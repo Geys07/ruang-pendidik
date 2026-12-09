@@ -1,0 +1,6 @@
+# REC-02 — static reconstruction candidate
+All recovered Dart files and assets preserved. Dependency constraints are inferred, not original lockfile. Flutter SDK 3.32.8 is a candidate. Android scaffold generated in CI with separate application ID; original OAuth callback intentionally not enabled in diagnostic build. Credentials remain placeholders: APK may compile but startup/auth/AI cannot be considered functional. Do not connect production backend or install over original. No runtime or compiler validation performed.
+
+Static risks: startup requires Supabase; wrapper relies on auth; student photo storage remote; class deletion performs multiple separate destructive operations and suppresses photo deletion errors; class-name joins may be ambiguous; server RLS and schema not available; missing logo_transparent.png; Montserrat not bundled. Verify these before feature changes. Registry is lexical inventory, not proof of complete semantic audit. Feature implementation HOLD.
+
+GitHub: upload project root to a private repository, run Recovery Android build manually from Actions. Analyze errors block APK build. Resolve dependencies and analyzer errors in next checkpoint. Diagnostic APK only, not commercial release.

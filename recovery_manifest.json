@@ -1,0 +1,466 @@
+{
+  "apk_sha256": "983c47cb6b4b9d587c843976af68d8847f1f3bdece391e40105a2da706246b50",
+  "apk_crc_ok": true,
+  "kernel_magic": "90abcdef",
+  "recovered": [
+    {
+      "path": "lib/database/ai_db_helper.dart",
+      "original_sha256": "b0a8da353a3e8f9b897782763f37aa09e1e6c5e1b4c64b8d43e9d5c2e250e943",
+      "bytes": 1697,
+      "working_copy_sha256": "b0a8da353a3e8f9b897782763f37aa09e1e6c5e1b4c64b8d43e9d5c2e250e943"
+    },
+    {
+      "path": "lib/main.dart",
+      "original_sha256": "de7a281da56d4d45a4c3cb451be9775520cabb8bfb43956dc33d8f811c8828ab",
+      "bytes": 2291,
+      "working_copy_sha256": "468765ab9c1d02dca8ed5c22b17bf097c2bf12eeaaafa14ff47320b9b43cb77d"
+    },
+    {
+      "path": "lib/models/ai_models.dart",
+      "original_sha256": "d727fe7a5a690767fa830f116b3c85aa924ad63a6a96872d07aae510bfdc4412",
+      "bytes": 1110,
+      "working_copy_sha256": "d727fe7a5a690767fa830f116b3c85aa924ad63a6a96872d07aae510bfdc4412"
+    },
+    {
+      "path": "lib/models/assessment_model.dart",
+      "original_sha256": "7dc2ee2f90f4168cb29505f860634f00ccbe395e3f2c25a36d06993a0594d870",
+      "bytes": 1228,
+      "working_copy_sha256": "7dc2ee2f90f4168cb29505f860634f00ccbe395e3f2c25a36d06993a0594d870"
+    },
+    {
+      "path": "lib/models/journal_model.dart",
+      "original_sha256": "99e5ebcbf3f42bd28ffa1bb96a1e0f7668a203a37df4e63e2f579d5804c70c11",
+      "bytes": 1109,
+      "working_copy_sha256": "99e5ebcbf3f42bd28ffa1bb96a1e0f7668a203a37df4e63e2f579d5804c70c11"
+    },
+    {
+      "path": "lib/models/kelas_model.dart",
+      "original_sha256": "ba3a68e5fa3aac74c6f5dd73e26aec88387e2796df892fcf38bb6cad7c62c7fd",
+      "bytes": 316,
+      "working_copy_sha256": "ba3a68e5fa3aac74c6f5dd73e26aec88387e2796df892fcf38bb6cad7c62c7fd"
+    },
+    {
+      "path": "lib/models/mapel_model.dart",
+      "original_sha256": "27bd2216fb39f8989f07c737a083d00f775fae1796dc16e7aa4e288771e67e57",
+      "bytes": 314,
+      "working_copy_sha256": "27bd2216fb39f8989f07c737a083d00f775fae1796dc16e7aa4e288771e67e57"
+    },
+    {
+      "path": "lib/models/schedule_model.dart",
+      "original_sha256": "e5c87993ba51a2f985adc790cedfa1ca00b18c0eef90f1428688915ec4263e91",
+      "bytes": 704,
+      "working_copy_sha256": "e5c87993ba51a2f985adc790cedfa1ca00b18c0eef90f1428688915ec4263e91"
+    },
+    {
+      "path": "lib/models/student_model.dart",
+      "original_sha256": "eda26b883f59a8186ffbd424f229cb39a899b488bf963f470ea93b9743c6d44e",
+      "bytes": 486,
+      "working_copy_sha256": "eda26b883f59a8186ffbd424f229cb39a899b488bf963f470ea93b9743c6d44e"
+    },
+    {
+      "path": "lib/models/surah_model.dart",
+      "original_sha256": "d1b60578765e661532da8d7e37219564075b63803007f0038606d1468b299dab",
+      "bytes": 6224,
+      "working_copy_sha256": "d1b60578765e661532da8d7e37219564075b63803007f0038606d1468b299dab"
+    },
+    {
+      "path": "lib/providers/card_settings_provider.dart",
+      "original_sha256": "89f81ffcd58719028a67520b038e2aa1bb4aee0fc5c5cfb74dab38f3e0a6992e",
+      "bytes": 3466,
+      "working_copy_sha256": "89f81ffcd58719028a67520b038e2aa1bb4aee0fc5c5cfb74dab38f3e0a6992e"
+    },
+    {
+      "path": "lib/providers/journal_settings_provider.dart",
+      "original_sha256": "d3c381e096f9ad382fa15ba0b00a84a72303fe5af339688b91963e1fcb9123e5",
+      "bytes": 471,
+      "working_copy_sha256": "d3c381e096f9ad382fa15ba0b00a84a72303fe5af339688b91963e1fcb9123e5"
+    },
+    {
+      "path": "lib/providers/sort_settings_provider.dart",
+      "original_sha256": "769ae9f4ba9d4ed9cdcf4e491dd518a9ff87ee4e3ba9bc015acf7eb3bba5f681",
+      "bytes": 1120,
+      "working_copy_sha256": "769ae9f4ba9d4ed9cdcf4e491dd518a9ff87ee4e3ba9bc015acf7eb3bba5f681"
+    },
+    {
+      "path": "lib/screens/about_screen.dart",
+      "original_sha256": "53701983a30440107344a6a87fdc02fe5588e3026ec4827c9838537591664d6a",
+      "bytes": 4208,
+      "working_copy_sha256": "53701983a30440107344a6a87fdc02fe5588e3026ec4827c9838537591664d6a"
+    },
+    {
+      "path": "lib/screens/add_student_form_screen.dart",
+      "original_sha256": "760878900feb67ab0ff31a51a00327e6e4a8078195478192ff21c9ea832a63a5",
+      "bytes": 5354,
+      "working_copy_sha256": "760878900feb67ab0ff31a51a00327e6e4a8078195478192ff21c9ea832a63a5"
+    },
+    {
+      "path": "lib/screens/ai/quiz_generator_screen.dart",
+      "original_sha256": "ee8a7041d91ee6420ea6d1d72243367dc4494b354bfb319bc9d3933fa25acccd",
+      "bytes": 10753,
+      "working_copy_sha256": "ee8a7041d91ee6420ea6d1d72243367dc4494b354bfb319bc9d3933fa25acccd"
+    },
+    {
+      "path": "lib/screens/ai/result_viewer_screen.dart",
+      "original_sha256": "3867e729af9a0fdf8eea656c94f6e1b8b9873ebaf97ad50b68d79f91df3117e2",
+      "bytes": 13414,
+      "working_copy_sha256": "3867e729af9a0fdf8eea656c94f6e1b8b9873ebaf97ad50b68d79f91df3117e2"
+    },
+    {
+      "path": "lib/screens/ai/rpp_generator_screen.dart",
+      "original_sha256": "db1d2af6a111b2bde8d7ede0478eaae2a78e1cf2e0901fce21d4eebdc61411aa",
+      "bytes": 8484,
+      "working_copy_sha256": "db1d2af6a111b2bde8d7ede0478eaae2a78e1cf2e0901fce21d4eebdc61411aa"
+    },
+    {
+      "path": "lib/screens/ai/rubric_generator_screen.dart",
+      "original_sha256": "52eecf06964f2f34d43a33ad04fa985ce363f03a01000e8064648d91481ac149",
+      "bytes": 8351,
+      "working_copy_sha256": "52eecf06964f2f34d43a33ad04fa985ce363f03a01000e8064648d91481ac149"
+    },
+    {
+      "path": "lib/screens/ai_screen.dart",
+      "original_sha256": "df480c047e285e77be6eec4b9e0f9f218bc386fe00269fb8ba362d94b4a34a53",
+      "bytes": 8193,
+      "working_copy_sha256": "df480c047e285e77be6eec4b9e0f9f218bc386fe00269fb8ba362d94b4a34a53"
+    },
+    {
+      "path": "lib/screens/assessment_detail_screen.dart",
+      "original_sha256": "a482d4972adcfcb9d73bea1a4107fed749f95ba034b2ad7db38edd2dd7855aba",
+      "bytes": 7535,
+      "working_copy_sha256": "a482d4972adcfcb9d73bea1a4107fed749f95ba034b2ad7db38edd2dd7855aba"
+    },
+    {
+      "path": "lib/screens/assessment_history_screen.dart",
+      "original_sha256": "9c96f7492149cdce1f191ece62a01abca53dc055d0cfa387d1b40b8bd0834b07",
+      "bytes": 16011,
+      "working_copy_sha256": "9c96f7492149cdce1f191ece62a01abca53dc055d0cfa387d1b40b8bd0834b07"
+    },
+    {
+      "path": "lib/screens/attendance_history_screen.dart",
+      "original_sha256": "4c0b0c7003a4582b03f0de949dee0b02349c814ed086a43d13ff47da3d69500a",
+      "bytes": 27879,
+      "working_copy_sha256": "4c0b0c7003a4582b03f0de949dee0b02349c814ed086a43d13ff47da3d69500a"
+    },
+    {
+      "path": "lib/screens/card_settings_screen.dart",
+      "original_sha256": "c7103d4df69dea4b9ebbeea05b714fa3b4cda1d4494078c519028867efd1c566",
+      "bytes": 5371,
+      "working_copy_sha256": "c7103d4df69dea4b9ebbeea05b714fa3b4cda1d4494078c519028867efd1c566"
+    },
+    {
+      "path": "lib/screens/class_detail_screen.dart",
+      "original_sha256": "8790b6d449af6e995cbc7033c72ad0f83ba33e1e05023a73d864ae84fafb524b",
+      "bytes": 27905,
+      "working_copy_sha256": "8790b6d449af6e995cbc7033c72ad0f83ba33e1e05023a73d864ae84fafb524b"
+    },
+    {
+      "path": "lib/screens/create_assessment_screen.dart",
+      "original_sha256": "3e74b81ff7a75731d930c8e521a65848e61fe1d202d44fa94a496a59dcfb9e79",
+      "bytes": 11180,
+      "working_copy_sha256": "3e74b81ff7a75731d930c8e521a65848e61fe1d202d44fa94a496a59dcfb9e79"
+    },
+    {
+      "path": "lib/screens/create_journal_screen.dart",
+      "original_sha256": "b31da286545d5a581730d638f44bdce2259630d341ab7155d15875a699094769",
+      "bytes": 19396,
+      "working_copy_sha256": "b31da286545d5a581730d638f44bdce2259630d341ab7155d15875a699094769"
+    },
+    {
+      "path": "lib/screens/create_tahfidz_screen.dart",
+      "original_sha256": "95141dc793de8ac2686db35e593802b53a7552c9f31587cca604a60f1c02eefc",
+      "bytes": 8209,
+      "working_copy_sha256": "95141dc793de8ac2686db35e593802b53a7552c9f31587cca604a60f1c02eefc"
+    },
+    {
+      "path": "lib/screens/create_tahsin_screen.dart",
+      "original_sha256": "555d77b6ed340a0e2abb713946c1bee6677cdae2656c25872c600213b893db31",
+      "bytes": 8856,
+      "working_copy_sha256": "555d77b6ed340a0e2abb713946c1bee6677cdae2656c25872c600213b893db31"
+    },
+    {
+      "path": "lib/screens/daily_attendance_screen.dart",
+      "original_sha256": "075ac25be660711b8370fd015d3391198f5008f4f6666cf6dc9cedc745bafa58",
+      "bytes": 12266,
+      "working_copy_sha256": "075ac25be660711b8370fd015d3391198f5008f4f6666cf6dc9cedc745bafa58"
+    },
+    {
+      "path": "lib/screens/download_barcode_screen.dart",
+      "original_sha256": "e1ef1e264f6ae564ad3a376e1b49482baa0140c1381b2fb08f2d1a5f80e7a252",
+      "bytes": 20047,
+      "working_copy_sha256": "e1ef1e264f6ae564ad3a376e1b49482baa0140c1381b2fb08f2d1a5f80e7a252"
+    },
+    {
+      "path": "lib/screens/edit_assessment_screen.dart",
+      "original_sha256": "1a868cb938b5a9f311776f7a1774a172b34084801c445643891c6e9fbebb6fd4",
+      "bytes": 9472,
+      "working_copy_sha256": "1a868cb938b5a9f311776f7a1774a172b34084801c445643891c6e9fbebb6fd4"
+    },
+    {
+      "path": "lib/screens/edit_periodic_tahfidz_screen.dart",
+      "original_sha256": "19bf5383bd8067a2f015077789ad3e71c21824bbac27d711c2f06776bde5d4e1",
+      "bytes": 10759,
+      "working_copy_sha256": "19bf5383bd8067a2f015077789ad3e71c21824bbac27d711c2f06776bde5d4e1"
+    },
+    {
+      "path": "lib/screens/edit_periodic_tahsin_screen.dart",
+      "original_sha256": "3682a9712a8248f5a9a745bd41e2ca115cf3002eff0e2f9cbe7f0f8dbf5092cd",
+      "bytes": 10809,
+      "working_copy_sha256": "3682a9712a8248f5a9a745bd41e2ca115cf3002eff0e2f9cbe7f0f8dbf5092cd"
+    },
+    {
+      "path": "lib/screens/edit_profile_screen.dart",
+      "original_sha256": "0398f95f41c2383a91a30924794654cc8c3b71f4f5e1e426d587fe7202556a85",
+      "bytes": 11119,
+      "working_copy_sha256": "0398f95f41c2383a91a30924794654cc8c3b71f4f5e1e426d587fe7202556a85"
+    },
+    {
+      "path": "lib/screens/edit_special_assessment_screen.dart",
+      "original_sha256": "5c441a30fc7daa37d659e9061333cf1f5da3c1cdf80684c0ca234ab918f40068",
+      "bytes": 10557,
+      "working_copy_sha256": "5c441a30fc7daa37d659e9061333cf1f5da3c1cdf80684c0ca234ab918f40068"
+    },
+    {
+      "path": "lib/screens/grading_settings_screen.dart",
+      "original_sha256": "8a2a44461c5c69172113d35f23b2afc506bd34357d6009f54619c2941e183e8f",
+      "bytes": 6140,
+      "working_copy_sha256": "8a2a44461c5c69172113d35f23b2afc506bd34357d6009f54619c2941e183e8f"
+    },
+    {
+      "path": "lib/screens/home_screen.dart",
+      "original_sha256": "11dd4e5197a1d75c00cc76ae5bac2c9aa0997002c24aac7b24661c796c7be13d",
+      "bytes": 22431,
+      "working_copy_sha256": "11dd4e5197a1d75c00cc76ae5bac2c9aa0997002c24aac7b24661c796c7be13d"
+    },
+    {
+      "path": "lib/screens/import_students_screen.dart",
+      "original_sha256": "b1e0afc1c965f22ebe4e5ec73577099a7ebf8336bffa8942db434a5cae04ebd8",
+      "bytes": 9179,
+      "working_copy_sha256": "b1e0afc1c965f22ebe4e5ec73577099a7ebf8336bffa8942db434a5cae04ebd8"
+    },
+    {
+      "path": "lib/screens/journal_detail_screen.dart",
+      "original_sha256": "529c9a49bb254802c6e77ef59008c479ac8201d022c5710b85b7bcbed58ebd1f",
+      "bytes": 12961,
+      "working_copy_sha256": "529c9a49bb254802c6e77ef59008c479ac8201d022c5710b85b7bcbed58ebd1f"
+    },
+    {
+      "path": "lib/screens/journal_info_screen.dart",
+      "original_sha256": "1f42a42ce97d27b174b3775c178b3b549cc8aba983ef24dd3e0dd7bbf7768087",
+      "bytes": 2628,
+      "working_copy_sha256": "1f42a42ce97d27b174b3775c178b3b549cc8aba983ef24dd3e0dd7bbf7768087"
+    },
+    {
+      "path": "lib/screens/journal_settings_screen.dart",
+      "original_sha256": "b35088ac9e05910d94eb88ecdaf635c87ef47812229c0dad60a27df25c60de62",
+      "bytes": 2852,
+      "working_copy_sha256": "b35088ac9e05910d94eb88ecdaf635c87ef47812229c0dad60a27df25c60de62"
+    },
+    {
+      "path": "lib/screens/kelas_screen.dart",
+      "original_sha256": "081072814e1b3db7b925d8e24caefc2f8be4344b241680ce7d5493769d4ab482",
+      "bytes": 14249,
+      "working_copy_sha256": "081072814e1b3db7b925d8e24caefc2f8be4344b241680ce7d5493769d4ab482"
+    },
+    {
+      "path": "lib/screens/login_screen.dart",
+      "original_sha256": "95f7e856ecaf2e866ff4016980252eb415bdde90be8d21f42659d2750ceb3b55",
+      "bytes": 6783,
+      "working_copy_sha256": "95f7e856ecaf2e866ff4016980252eb415bdde90be8d21f42659d2750ceb3b55"
+    },
+    {
+      "path": "lib/screens/mapel_screen.dart",
+      "original_sha256": "4fbf206174ed919d8fcc9126ba723238c8427654dee972801b92b7325996f428",
+      "bytes": 5804,
+      "working_copy_sha256": "4fbf206174ed919d8fcc9126ba723238c8427654dee972801b92b7325996f428"
+    },
+    {
+      "path": "lib/screens/periodic_assessment_history_screen.dart",
+      "original_sha256": "d64303091d18d83a3500c19a9767ec6ec980f99ea6fe3215ab8a79f861968ed0",
+      "bytes": 9872,
+      "working_copy_sha256": "d64303091d18d83a3500c19a9767ec6ec980f99ea6fe3215ab8a79f861968ed0"
+    },
+    {
+      "path": "lib/screens/periodic_tahfidz_assessment_screen.dart",
+      "original_sha256": "c7c84c8bae86f1dc09efb957b01c678ab03820f14a1d6d6835de39d2c6742b08",
+      "bytes": 11186,
+      "working_copy_sha256": "c7c84c8bae86f1dc09efb957b01c678ab03820f14a1d6d6835de39d2c6742b08"
+    },
+    {
+      "path": "lib/screens/periodic_tahfidz_detail_screen.dart",
+      "original_sha256": "4ec2e8f03b4201e28460ba2ada623ddda4d1808d9861a8fa74e1dc19a27f0757",
+      "bytes": 15979,
+      "working_copy_sha256": "4ec2e8f03b4201e28460ba2ada623ddda4d1808d9861a8fa74e1dc19a27f0757"
+    },
+    {
+      "path": "lib/screens/periodic_tahsin_assessment_screen.dart",
+      "original_sha256": "0986aadce68432d0616be79a826f70d380bd19f921d41e8c71eace6f0e7e2d47",
+      "bytes": 11723,
+      "working_copy_sha256": "0986aadce68432d0616be79a826f70d380bd19f921d41e8c71eace6f0e7e2d47"
+    },
+    {
+      "path": "lib/screens/periodic_tahsin_detail_screen.dart",
+      "original_sha256": "26e830c1a19ec90c1f5f77a981706e947822889c07bd8432a474afb9a5575e44",
+      "bytes": 13725,
+      "working_copy_sha256": "26e830c1a19ec90c1f5f77a981706e947822889c07bd8432a474afb9a5575e44"
+    },
+    {
+      "path": "lib/screens/profile_screen.dart",
+      "original_sha256": "b207ee5c78dd0bcd7e06039557dfc29344c686881668be5d6ab0c0e4228414ba",
+      "bytes": 4559,
+      "working_copy_sha256": "b207ee5c78dd0bcd7e06039557dfc29344c686881668be5d6ab0c0e4228414ba"
+    },
+    {
+      "path": "lib/screens/scanner_screen.dart",
+      "original_sha256": "2aee84d8510c9d03d572c2ed4546a939d4ba4f3558e37c7e9d2e6b01c4b2559e",
+      "bytes": 973,
+      "working_copy_sha256": "2aee84d8510c9d03d572c2ed4546a939d4ba4f3558e37c7e9d2e6b01c4b2559e"
+    },
+    {
+      "path": "lib/screens/schedule_form_screen.dart",
+      "original_sha256": "25751d2383c063d61e5e97e5a1ce81f3d5764c76d2acd5cb1f6e16a41a6ef080",
+      "bytes": 8832,
+      "working_copy_sha256": "25751d2383c063d61e5e97e5a1ce81f3d5764c76d2acd5cb1f6e16a41a6ef080"
+    },
+    {
+      "path": "lib/screens/schedule_screen.dart",
+      "original_sha256": "e88c6a3ed0293aa31f8aa026bea5d626f843aca8da9e6e4880101f1e0ff961a7",
+      "bytes": 10324,
+      "working_copy_sha256": "e88c6a3ed0293aa31f8aa026bea5d626f843aca8da9e6e4880101f1e0ff961a7"
+    },
+    {
+      "path": "lib/screens/settings_screen.dart",
+      "original_sha256": "58d1468ff55f35cd3be77d1f91fc612304da0aad66afb8dc74f48ee8e101e474",
+      "bytes": 5685,
+      "working_copy_sha256": "58d1468ff55f35cd3be77d1f91fc612304da0aad66afb8dc74f48ee8e101e474"
+    },
+    {
+      "path": "lib/screens/splash_screen.dart",
+      "original_sha256": "f6fed4bcd7fd8b1e8ed63528ff422affd3d72e3b832131ee930c694cbf24de3e",
+      "bytes": 1157,
+      "working_copy_sha256": "f6fed4bcd7fd8b1e8ed63528ff422affd3d72e3b832131ee930c694cbf24de3e"
+    },
+    {
+      "path": "lib/screens/student_detail_screen.dart",
+      "original_sha256": "2e4a2c68bf1d890f64ac94ff0200fedf1710ef0990ca8a791abd625fa8322b51",
+      "bytes": 12497,
+      "working_copy_sha256": "2e4a2c68bf1d890f64ac94ff0200fedf1710ef0990ca8a791abd625fa8322b51"
+    },
+    {
+      "path": "lib/screens/student_form_screen.dart",
+      "original_sha256": "08b4cb87447200d0614b37e591ce269389b47ca42ca2eb6eda89ab0e3892addf",
+      "bytes": 10508,
+      "working_copy_sha256": "08b4cb87447200d0614b37e591ce269389b47ca42ca2eb6eda89ab0e3892addf"
+    },
+    {
+      "path": "lib/screens/student_list_screen.dart",
+      "original_sha256": "9771b9f04c85d7da4fd1fbdb95c45687c32be4e32ff0df923aebd1c0a4161f4c",
+      "bytes": 10712,
+      "working_copy_sha256": "9771b9f04c85d7da4fd1fbdb95c45687c32be4e32ff0df923aebd1c0a4161f4c"
+    },
+    {
+      "path": "lib/screens/tahfidz_detail_screen.dart",
+      "original_sha256": "6e7d228640b4be7c47ebb7930f0c68550138db9532861838be02aa3229f9e87f",
+      "bytes": 10312,
+      "working_copy_sha256": "6e7d228640b4be7c47ebb7930f0c68550138db9532861838be02aa3229f9e87f"
+    },
+    {
+      "path": "lib/screens/tahsin_detail_screen.dart",
+      "original_sha256": "b8f9a765792ca6df02a9d6445cf553d6bbaed434ea5df4ff0d949375619cc08e",
+      "bytes": 10447,
+      "working_copy_sha256": "b8f9a765792ca6df02a9d6445cf553d6bbaed434ea5df4ff0d949375619cc08e"
+    },
+    {
+      "path": "lib/screens/teaching_journal_screen.dart",
+      "original_sha256": "02c3e438401e2da9f975f7ff8c7005d7a9df81279d00701c6ed04ce3883aac67",
+      "bytes": 13227,
+      "working_copy_sha256": "02c3e438401e2da9f975f7ff8c7005d7a9df81279d00701c6ed04ce3883aac67"
+    },
+    {
+      "path": "lib/screens/wrapper.dart",
+      "original_sha256": "5001adf2ce9d20c11f5d288d034f1793caef665748903fcc063e94a5ed856af5",
+      "bytes": 964,
+      "working_copy_sha256": "5001adf2ce9d20c11f5d288d034f1793caef665748903fcc063e94a5ed856af5"
+    },
+    {
+      "path": "lib/services/ai_service.dart",
+      "original_sha256": "9ef45c0f130fa9ad8d5de4fad9d9736c47b275b7f709f53193fb9f3321b01362",
+      "bytes": 3472,
+      "working_copy_sha256": "c7de74c915a74b8625814a27bd634701d4e9a14bd6f893e917c7ce6fe9aa471e"
+    },
+    {
+      "path": "lib/services/export_service.dart",
+      "original_sha256": "45d4d0671c3aaf6155ae40ede4d1348f32472212612f004af42bdff0c79bf57c",
+      "bytes": 6051,
+      "working_copy_sha256": "45d4d0671c3aaf6155ae40ede4d1348f32472212612f004af42bdff0c79bf57c"
+    },
+    {
+      "path": "lib/theme/pastel_theme.dart",
+      "original_sha256": "8ba6b602af1d4a3cb806671ffb418e01ecd87d0374fec13aae1657ea98ed342a",
+      "bytes": 1834,
+      "working_copy_sha256": "8ba6b602af1d4a3cb806671ffb418e01ecd87d0374fec13aae1657ea98ed342a"
+    },
+    {
+      "path": "lib/widgets/student_avatar.dart",
+      "original_sha256": "62d7a3a59253c2ae056673df7e4f223749db3f3b0ec34a90a114716e10dc594f",
+      "bytes": 2737,
+      "working_copy_sha256": "62d7a3a59253c2ae056673df7e4f223749db3f3b0ec34a90a114716e10dc594f"
+    },
+    {
+      "path": "lib/widgets/user_avatar.dart",
+      "original_sha256": "cb960da460daa3b16d37692007187552538ef2c4a4eeb4862d5856a6c8d8f56d",
+      "bytes": 3293,
+      "working_copy_sha256": "cb960da460daa3b16d37692007187552538ef2c4a4eeb4862d5856a6c8d8f56d"
+    }
+  ],
+  "missing": [],
+  "direct_imports": [
+    "barcode_widget",
+    "docx_template",
+    "dropdown_search",
+    "excel",
+    "file_picker",
+    "file_saver",
+    "flutter",
+    "flutter_image_compress",
+    "flutter_localizations",
+    "google_generative_ai",
+    "image_picker",
+    "intl",
+    "mobile_scanner",
+    "path",
+    "path_provider",
+    "pdf",
+    "printing",
+    "provider",
+    "ruangpendidik",
+    "share_plus",
+    "shared_preferences",
+    "sqflite",
+    "supabase_flutter",
+    "url_launcher"
+  ],
+  "build_test": "NOT_RUN",
+  "missing_internal_imports": [],
+  "missing_referenced_assets": [
+    "assets/images/logo_transparent.png"
+  ],
+  "asset_count": 10,
+  "launcher_count": 10,
+  "credential_redactions": [
+    "lib/main.dart",
+    "lib/services/ai_service.dart"
+  ],
+  "source_bytes": 559760,
+  "screen_count": 50,
+  "supabase_literal_tables": [
+    "assessments",
+    "attendances",
+    "classes",
+    "grading_settings",
+    "journals",
+    "schedules",
+    "school_info",
+    "students",
+    "subjects"
+  ]
+}
