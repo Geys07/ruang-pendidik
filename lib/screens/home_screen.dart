@@ -4,7 +4,6 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 import 'dart:async';
 
 // --- IMPORT LAYAR-LAYAR LAIN ---
-import 'package:ruangpendidik/screens/ai_screen.dart'; // <-- TAMBAHKAN INI
 import 'package:ruangpendidik/screens/download_barcode_screen.dart';
 import 'package:ruangpendidik/screens/kelas_screen.dart';
 import 'package:ruangpendidik/screens/mapel_screen.dart';
@@ -323,7 +322,6 @@ class _HomeScreenState extends State<HomeScreen> {
       {'label': 'Siswa', 'icon': Icons.people_rounded, 'color': PastelColors.cardPurple, 'iconColor': Colors.purple[300], 'page': const StudentListScreen()},
       {'label': 'Jurnal', 'icon': Icons.edit_note_rounded, 'color': PastelColors.cardOrange, 'iconColor': Colors.orange[300], 'page': const TeachingJournalScreen()},
       // --- PERUBAHAN DI SINI ---
-      {'label': 'AI', 'icon': Icons.auto_awesome_rounded, 'color': PastelColors.cardYellow, 'iconColor': Colors.yellow[700], 'page': const AiScreen()},
     ];
 
     return Column(
