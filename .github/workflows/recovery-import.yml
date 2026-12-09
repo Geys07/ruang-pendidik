@@ -20,32 +20,23 @@ jobs:
           flutter-version: '3.32.8'
           channel: stable
       - run: python3 tools/bootstrap_android.py
-      - name: Align Android SDK with recovered dependencies
+      - name: Align Android SDK
         run: |
           python3 - <<'PY'
           import pathlib, re
           p = pathlib.Path('android/app/build.gradle.kts')
           s = p.read_text()
           for key, value in [('compileSdk', '36'), ('minSdk', '23'), ('ndkVersion', '"27.0.12077973"')]:
-              s, n = re.subn(r'(?m)^(\s*'+key+r'\s*=\s*).+
-      - run: flutter pub get
-      - run: flutter analyze --no-fatal-infos --no-fatal-warnings
-        continue-on-error: true
-      - run: flutter build apk --debug
-      - uses: actions/upload-artifact@v4
-        with:
-          name: recovery-diagnostic-apk
-          path: build/app/outputs/flutter-apk/app-debug.apk
-, lambda m: m.group(1)+value, s)
+              s, n = re.subn(r'(?m)^([ \t]*'+key+r'[ \t]*=[ \t]*).+$', lambda m: m.group(1)+value, s)
               assert n == 1, key
           p.write_text(s)
           PY
           sdkmanager "platforms;android-36" "ndk;27.0.12077973"
       - run: flutter pub get
       - run: flutter analyze --no-fatal-infos --no-fatal-warnings
-        continue-on-error: true
       - run: flutter build apk --debug
       - uses: actions/upload-artifact@v4
         with:
           name: recovery-diagnostic-apk
           path: build/app/outputs/flutter-apk/app-debug.apk
+          if-no-files-found: error
