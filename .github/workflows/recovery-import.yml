@@ -1,0 +1,55 @@
+name: Recovery R03 import and diagnostic
+on:
+  push:
+    paths:
+      - '.github/workflows/recovery-import.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  recovery:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and extract baseline
+        run: |
+          python3 - <<'PY'
+          import zipfile, pathlib, hashlib
+          p=pathlib.Path('Ruang-Pendidik-Recovery-R02.zip')
+          b=p.read_bytes()
+          assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()=='f9d52712cb4f78fd34095a1569be0ed5d198ef04'
+          with zipfile.ZipFile(p) as z:
+              assert z.testzip() is None
+              for n in z.namelist():
+                  q=pathlib.PurePosixPath(n)
+                  assert not q.is_absolute() and '..' not in q.parts
+                  if n.startswith('.github/'): continue
+                  z.extract(n)
+          assert len(list(pathlib.Path('lib').rglob('*.dart')))==68
+          PY
+      - name: Commit recovered baseline
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --all
+          if ! git diff --cached --quiet; then
+            git commit -m "Recovery R03: import verified R02 baseline"
+            git push origin HEAD:main
+          fi
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.32.8'
+          channel: stable
+      - run: python3 tools/bootstrap_android.py
+      - run: flutter pub get
+      - run: flutter analyze --no-fatal-infos --no-fatal-warnings
+        continue-on-error: true
+      - run: flutter build apk --debug
+      - uses: actions/upload-artifact@v4
+        with:
+          name: recovery-diagnostic-apk
+          path: build/app/outputs/flutter-apk/app-debug.apk
