@@ -11,13 +11,11 @@ dependencies:
     sdk: flutter
   cupertino_icons: ^1.0.8
   barcode_widget: ^2.0.4
-  docx_template: ^0.4.0
   dropdown_search: ^5.0.6
   excel: ^4.0.6
   file_picker: ^8.3.7
   file_saver: ^0.3.1
   flutter_image_compress: ^2.4.0
-  google_generative_ai: ^0.4.7
   image_picker: ^1.1.2
   intl: any
   mobile_scanner: ^6.0.11
@@ -38,4 +36,3 @@ flutter:
   uses-material-design: true
   assets:
     - assets/images/
-    - assets/templates/
