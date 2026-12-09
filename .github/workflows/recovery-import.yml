@@ -31,7 +31,7 @@ jobs:
               assert n == 1, key
           p.write_text(s)
           PY
-          sdkmanager "platforms;android-36" "ndk;27.0.12077973"
+          "${ANDROID_HOME:-/usr/local/lib/android/sdk}/cmdline-tools/latest/bin/sdkmanager" "platforms;android-36" "ndk;27.0.12077973"
       - run: flutter pub get
       - run: flutter analyze --no-fatal-infos --no-fatal-warnings
       - run: flutter build apk --debug
