@@ -1,8 +1,8 @@
 name: Recovery R03 import and diagnostic
 on:
   push:
-    paths:
-      - '.github/workflows/recovery-import.yml'
+    branches:
+      - offline/r01
   workflow_dispatch:
 permissions:
   contents: read
